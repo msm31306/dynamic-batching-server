@@ -26,7 +26,7 @@ class MockModel:
 class DistilBertModel:
     """Real CPU model: DistilBERT fine-tuned on SST-2 (positive/negative sentiment)."""
 
-    NAME = "distilbert-base-uncased-finetuned-sst-2-english"
+    NAME = "distilbert/distilbert-base-uncased-finetuned-sst-2-english"
 
     def __init__(self):
         # Imported here so the mock-only setup does not need torch installed.
